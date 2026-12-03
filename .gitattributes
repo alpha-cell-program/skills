@@ -1,0 +1,2 @@
+# The repository is documentation, not a shell project.
+*.sh linguist-detectable=false
